@@ -1,0 +1,28 @@
+header{
+    background-color: aqua;
+    padding: 7px;
+}
+header nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+header nav ul{
+    list-style: none;
+    display: flex;
+}
+header nav ul li{
+    margin-left: 40px;
+    background-color: bisque;
+}
+.banner{
+    width: 100%;
+    overflow: hidden;
+}
+.banner img{
+    width: 500px;
+    height: auto;
+    object-fit: cover;
+    display: block;
+    margin-bottom: 100px;
+}
